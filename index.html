@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chandana Nimishakavi | Software Engineer & Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Chandana Nimishakavi — Aspiring Software Engineer, MCA student, Full-Stack Developer, and AI/ML & Data Analytics enthusiast building practical digital solutions."
+    />
+    <meta
+      name="keywords"
+      content="Chandana Nimishakavi, Software Engineer, Full-Stack Developer, AI ML, Data Analytics, MCA, React, Python, Portfolio"
+    />
+    <meta name="author" content="Chandana Nimishakavi" />
+    <meta property="og:title" content="Chandana Nimishakavi | Software Engineer Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore full-stack web applications, AI/ML projects, Python automation, and data analytics dashboards by Chandana Nimishakavi."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          const saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#060913] dark:text-slate-100 antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
