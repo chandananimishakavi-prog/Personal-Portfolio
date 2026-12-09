@@ -5,9 +5,6 @@ import {
   Code2,
   Database,
   Download,
-  Github,
-  Linkedin,
-  Mail,
   Terminal,
 } from 'lucide-react';
 import { PROFILE } from '../data/profile';
@@ -93,55 +90,6 @@ export default function Hero({ onOpenResume }) {
               <Download className="w-4 h-4" />
               <span>Download Resume</span>
             </button>
-
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-200/70 dark:hover:bg-slate-800/70 transition-colors"
-            >
-              <span>Contact Me</span>
-            </a>
-          </div>
-
-          {/* Social links */}
-          <div className="pt-2 flex flex-wrap items-center gap-3">
-            <a
-              href={PROFILE.githubUrl}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium glass-card text-slate-700 dark:text-slate-200 hover:border-cyan-500/50 hover:text-cyan-500 transition-colors"
-            >
-              <Github className="w-4 h-4" />
-              <span>GitHub</span>
-            </a>
-
-            {PROFILE.linkedinUrl ? (
-              <a
-                href={PROFILE.linkedinUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium glass-card text-slate-700 dark:text-slate-200 hover:border-blue-500/50 hover:text-blue-500 transition-colors"
-              >
-                <Linkedin className="w-4 h-4" />
-                <span>LinkedIn</span>
-              </a>
-            ) : (
-              <a
-                href="#contact"
-                title="Add your LinkedIn URL in src/data/profile.js"
-                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium glass-card text-slate-600 dark:text-slate-300 hover:border-blue-500/50 hover:text-blue-500 transition-colors"
-              >
-                <Linkedin className="w-4 h-4" />
-                <span>LinkedIn</span>
-              </a>
-            )}
-
-            <a
-              href={PROFILE.email ? `mailto:${PROFILE.email}` : '#contact'}
-              className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium glass-card text-slate-700 dark:text-slate-200 hover:border-violet-500/50 hover:text-violet-400 transition-colors"
-            >
-              <Mail className="w-4 h-4" />
-              <span>Email</span>
-            </a>
           </div>
         </motion.div>
 
