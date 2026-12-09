@@ -24,7 +24,7 @@ export const EXPERIENCES = [
   {
     id: 'MERN Stack Web Development',
     organization: 'UptoSkills',
-    role: 'Web Development Intern',
+    role: 'MERN Stack Development Intern',
     period: 'April 2026 - July 2026',
     type: 'Internship',
     repoUrl: 'https://github.com/chandananimishakavi-prog/LMS-system',
