@@ -22,7 +22,6 @@ export default function Education() {
           <p className="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-300">
             Academic timeline centered on Master of Computer Applications (MCA) with editable entries for prior degrees in{' '}
             <code className="font-mono text-xs text-blue-600 dark:text-cyan-300">
-              src/data/education.js
             </code>
             .
           </p>
@@ -60,11 +59,10 @@ export default function Education() {
 
                 <div className="flex flex-wrap items-center gap-2">
                   <span
-                    className={`px-3 py-1 rounded-full text-xs font-medium border ${
-                      edu.status.includes('Current')
-                        ? 'bg-cyan-500/10 text-cyan-600 dark:text-cyan-300 border-cyan-500/30'
-                        : 'bg-slate-500/10 text-slate-600 dark:text-slate-300 border-slate-500/25'
-                    }`}
+                    className={`px-3 py-1 rounded-full text-xs font-medium border ${edu.status.includes('Current')
+                      ? 'bg-cyan-500/10 text-cyan-600 dark:text-cyan-300 border-cyan-500/30'
+                      : 'bg-slate-500/10 text-slate-600 dark:text-slate-300 border-slate-500/25'
+                      }`}
                   >
                     {edu.status}
                   </span>
