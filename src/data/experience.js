@@ -49,37 +49,6 @@ export const EXPERIENCES = [
   },
 ];
 
-export const LEARNING_ITEMS = [
-  {
-    id: 'mca-coursework',
-    category: 'Academic Projects',
-    title: 'MCA Core & Applied Engineering',
-    description:
-      'Built an AI-Based Career Recommendation System (TF-IDF, Cosine Similarity, KNN), explored Java OOP/Collections/Threads coursework, and collaborated on multi-portal web architectures.',
-  },
-  {
-    id: 'internship-practice',
-    category: 'Internship Projects',
-    title: 'Hands-On Python & Analytics Deliverables',
-    description:
-      'Delivered practical automation scripts, CSV portfolio trackers, terminal chatbots, and Power BI dashboards across Datheon and Future Interns tasks.',
-  },
-  {
-    id: 'practical-dev',
-    category: 'Practical Development Experience',
-    title: 'Full-Stack & AI Workflow Integration',
-    description:
-      'Connecting React/TypeScript interfaces with Express.js REST APIs, PostgreSQL/Prisma, MongoDB, SQLite, and modern AI pipelines (LangGraph, Groq API, Scikit-learn).',
-  },
-  {
-    id: 'certifications-verified',
-    category: 'Certifications & Achievements',
-    title: '7 Verified Certifications & Workshops',
-    description:
-      'Completed technical and professional certifications across AI developer tools, Data Analytics, Data Science with Python, Robotics, Internet of Things (IoT), and soft skills.',
-  },
-];
-
 export const CERTIFICATIONS = [
   {
     id: 'copilot-dev-days',
