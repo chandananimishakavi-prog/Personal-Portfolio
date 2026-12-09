@@ -20,7 +20,7 @@ export const EDUCATION_LIST = [
   },
   {
     id: 'undergrad',
-    degree: "Bachelor's Degree (Editable — e.g., B.Sc. / BCA)",
+    degree: "Bachelor of Science",
     institution: 'St. Francis College for Women',
     period: '2022-2025',
     grade: '8.23',
