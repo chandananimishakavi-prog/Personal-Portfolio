@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Download, Menu, Moon, Sun, X } from 'lucide-react';
-import { PROFILE } from '../data/profile';
+import { PROFILE, openResume } from '../data/profile';
 
 const NAV_LINKS = [
   { id: 'home', label: 'Home' },
@@ -46,14 +46,7 @@ export default function Navbar({ theme, onToggleTheme, onOpenResume }) {
 
   const handleResumeClick = () => {
     setMobileOpen(false);
-    if (PROFILE.resumePdfAvailable && PROFILE.resumeUrl) {
-      const a = document.createElement('a');
-      a.href = PROFILE.resumeUrl;
-      a.download = 'Chandana_Nimishakavi_Resume.pdf';
-      a.click();
-    } else {
-      onOpenResume();
-    }
+    openResume(onOpenResume);
   };
 
   return (

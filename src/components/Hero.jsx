@@ -6,7 +6,7 @@ import {
   Database,
   Download,
 } from 'lucide-react';
-import { PROFILE } from '../data/profile';
+import { PROFILE, openResume } from '../data/profile';
 
 const FLOATING_BADGES = [
   { label: '', icon: Code2, pos: '-top-4 left-4', delay: 0 },
@@ -15,16 +15,7 @@ const FLOATING_BADGES = [
 ];
 
 export default function Hero({ onOpenResume }) {
-  const handleResumeAction = () => {
-    if (PROFILE.resumePdfAvailable && PROFILE.resumeUrl) {
-      const a = document.createElement('a');
-      a.href = PROFILE.resumeUrl;
-      a.download = 'Chandana_Nimishakavi_Resume.pdf';
-      a.click();
-    } else {
-      onOpenResume();
-    }
-  };
+  const handleResumeAction = () => openResume(onOpenResume);
 
   return (
     <section

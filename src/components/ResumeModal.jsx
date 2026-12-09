@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Printer, X, FileText } from 'lucide-react';
+import { ExternalLink, Printer, X, FileText } from 'lucide-react';
 import { PROFILE } from '../data/profile';
 import { SKILL_CATEGORIES } from '../data/skills';
 import { EXPERIENCES, CERTIFICATIONS } from '../data/experience';
@@ -37,12 +37,23 @@ export default function ResumeModal({ isOpen, onClose }) {
                 Resume Preview
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                Drop your PDF into <code className="font-mono">public/resume/Chandana_Nimishakavi_Resume.pdf</code> and enable <code className="font-mono">resumePdfAvailable</code> in <code className="font-mono">src/data/profile.js</code>, or print/save this view as PDF.
+                View the hosted resume or print/save this summary as PDF.
               </p>
             </div>
           </div>
 
           <div className="flex items-center gap-2">
+            {PROFILE.resumeUrl && (
+              <a
+                href={PROFILE.resumeUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-cyan-500/50"
+              >
+                <ExternalLink className="w-3.5 h-3.5" />
+                <span>Open Resume</span>
+              </a>
+            )}
             <button
               type="button"
               onClick={() => window.print()}
