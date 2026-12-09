@@ -35,7 +35,7 @@ export const PROFILE = {
 
   // Drop your PDF resume into `public/resume/Chandana_Nimishakavi_Resume.pdf`
   // and set resumePdfAvailable to true for direct one-click PDF download.
-  resumeUrl: '/resume/Chandana_Nimishakavi_Resume.pdf',
+  resumeUrl: 'https://drive.google.com/file/d/1NU3ie__JiAMw467W1UJPjuEF7eP-6mS7/view?usp=drive_link',
   resumePdfAvailable: false,
 };
 
