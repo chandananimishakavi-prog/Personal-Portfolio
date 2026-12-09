@@ -23,7 +23,7 @@ export default function Education() {
             Academic timeline centered on Master of Computer Applications (MCA) with editable entries for prior degrees in{' '}
             <code className="font-mono text-xs text-blue-600 dark:text-cyan-300">
             </code>
-            .
+
           </p>
         </motion.div>
 

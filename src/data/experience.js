@@ -7,7 +7,7 @@ export const EXPERIENCES = [
     id: 'datheon-python',
     organization: 'Datheon',
     role: 'Python Programming Intern',
-    period: 'Add internship dates in src/data/experience.js',
+    period: 'Oct 2026 - Nov 2026',
     type: 'Internship',
     repoUrl: 'https://github.com/chandananimishakavi-prog/Datheon_Python_Programming_Internship',
     technologies: ['Python', 'OS Module', 'CSV', 'Random', 'Regex', 'Git', 'GitHub'],
@@ -22,21 +22,30 @@ export const EXPERIENCES = [
     skillsDeveloped: ['Python Scripting', 'File & CSV Processing', 'CLI Design', 'Git Version Control'],
   },
   {
-    id: 'future-interns-da',
-    organization: 'Future Interns',
-    role: 'Data Analytics Intern',
-    period: 'Add internship dates in src/data/experience.js',
+    id: 'MERN Stack Web Development',
+    organization: 'UptoSkills',
+    role: 'Web Development Intern',
+    period: 'April 2026 - July 2026',
     type: 'Internship',
-    repoUrl: 'https://github.com/chandananimishakavi-prog/FUTURE_DS_Task01',
-    technologies: ['Power BI', 'Data Analytics', 'Data Visualization', 'Pandas'],
+    repoUrl: 'https://github.com/chandananimishakavi-prog/LMS-system',
+    technologies: ['React.js', 'HTML', 'CSS', 'JavaScript', 'Vite'],
     summary:
-      'Applied business intelligence and data visualization techniques to turn raw sales data into executive-ready analytical dashboards.',
+      'Worked on developing a user-friendly education platform, focusing on responsive frontend development, modern UI design, and student engagement features.',
     tasks: [
-      'Designed an interactive Power BI dashboard with KPI cards and dynamic slicers',
-      'Analyzed revenue trends, top 10 products, and country-wise sales distributions',
-      'Structured visual reports to communicate clear business insights to stakeholders',
+      'Developed responsive frontend components for an online learning platform',
+      'Designed modern dark and light mode interfaces for an improved user experience',
+      'Created login and registration page interfaces with OTP verification flow planning',
+      'Implemented navigation structures and planned protected routes for authenticated users',
+      'Designed a Jobs page with job application functionality'
     ],
-    skillsDeveloped: ['Power BI Modeling', 'KPI Reporting', 'Exploratory Data Analysis', 'Data Storytelling'],
+    skillsDeveloped: [
+      'React.js Development',
+      'Responsive Web Design',
+      'Component-Based Architecture',
+      'UI/UX Design',
+      'Frontend Development',
+      'Authentication Concepts'
+    ],
   },
 ];
 
