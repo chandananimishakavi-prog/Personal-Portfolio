@@ -141,42 +141,4 @@ export const PROJECTS = [
     visualTag: 'WEB APP · PENDING SYNC',
     highlights: ['GitHub Initialized', 'Editable Entry'],
   },
-  {
-    id: 'celebrity-learning-platform',
-    title: 'Celebrity Learning Platform',
-    shortLabel: 'Private / Local Repository',
-    status: 'Private Repository',
-    categories: ['Web Development', 'Full-Stack Development'],
-    technologies: ['Web Development'],
-    description:
-      'Learning platform project (`Celebrity-learning-platform`). The repository is not publicly visible on GitHub yet, so verified functionality and stack details are left editable.',
-    features: [
-      'Placeholder entry ready for verified modules once the repository is made public',
-    ],
-    githubUrl: null,
-    liveUrl: null,
-    repoNote: 'Repository Celebrity-learning-platform is private or not yet published publicly.',
-    visualTheme: 'from-slate-700/40 via-indigo-600/20 to-violet-600/20',
-    visualTag: 'PRIVATE REPO',
-    highlights: ['Private Repo', 'Ready to Link'],
-  },
-  {
-    id: 'uptoskills-platform',
-    title: 'Uptoskills Education Platform',
-    shortLabel: 'Education Platform',
-    status: 'In Development',
-    categories: ['Web Development', 'Full-Stack Development'],
-    technologies: ['Web Development'],
-    description:
-      'An education platform project currently in development. Planned features are tracked separately and only verified implemented modules will be listed here.',
-    features: [
-      'Currently in development — add verified implemented features as milestones ship',
-    ],
-    githubUrl: null,
-    liveUrl: null,
-    repoNote: 'Marked In Development so planned capabilities are not overstated.',
-    visualTheme: 'from-cyan-500/20 via-blue-600/20 to-slate-800/40',
-    visualTag: 'IN DEVELOPMENT',
-    highlights: ['Active Build', 'Milestone Tracking'],
-  },
 ];
