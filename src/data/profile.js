@@ -2,7 +2,7 @@ import profilePhoto from '../assets/profile.jpg';
 
 /**
  * Central profile configuration.
- * Update social links, email, contactEndpoint, profileImage, and resumeUrl here.
+ * Update social links, email, profileImage, and resumeUrl here.
  */
 export const PROFILE = {
   name: 'Chandana Nimishakavi',
@@ -32,10 +32,6 @@ export const PROFILE = {
   // Add your LinkedIn profile URL and email address when ready.
   linkedinUrl: 'www.linkedin.com/in/nimishakavichandana',
   email: 'chandananimishakavi@gmail.com',
-
-  // Optional: Add a Formspree or Web3Forms endpoint (e.g. "https://formspree.io/f/your-id")
-  // to enable live contact form submissions without a custom backend.
-  contactEndpoint: '',
 
   // Drop your PDF resume into `public/resume/Chandana_Nimishakavi_Resume.pdf`
   // and set resumePdfAvailable to true for direct one-click PDF download.
