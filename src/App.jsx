@@ -11,7 +11,6 @@ import Achievements from './components/Achievements';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ResumeModal from './components/ResumeModal';
-
 export default function App() {
   const [theme, setTheme] = useState(() => {
     try {
@@ -22,7 +21,6 @@ export default function App() {
     }
   });
   const [resumeOpen, setResumeOpen] = useState(false);
-
   useEffect(() => {
     const root = document.documentElement;
     if (theme === 'dark') {
@@ -36,11 +34,9 @@ export default function App() {
       // Ignore storage failures in restricted contexts
     }
   }, [theme]);
-
   const toggleTheme = () => {
     setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
   };
-
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-[#060913] dark:text-slate-100 transition-colors duration-300">
       <Navbar
@@ -48,7 +44,6 @@ export default function App() {
         onToggleTheme={toggleTheme}
         onOpenResume={() => setResumeOpen(true)}
       />
-
       <main>
         <Hero onOpenResume={() => setResumeOpen(true)} />
         <About />
@@ -60,9 +55,7 @@ export default function App() {
         <Achievements />
         <Contact />
       </main>
-
       <Footer />
-
       <ResumeModal isOpen={resumeOpen} onClose={() => setResumeOpen(false)} />
     </div>
   );

@@ -5,7 +5,6 @@ import {
   Code2,
   Database,
   Download,
-  Terminal,
 } from 'lucide-react';
 import { PROFILE } from '../data/profile';
 
@@ -116,10 +115,6 @@ export default function Hero({ onOpenResume }) {
                   <span className="w-2.5 h-2.5 rounded-full bg-amber-400/80" />
                   <span className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
                 </div>
-                <span className="font-mono text-[11px] text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
-                  <Terminal className="w-3.5 h-3.5 text-cyan-400" />
-                  developer.profile.jsx
-                </span>
               </div>
 
               {/* Replaceable Profile Image Container */}
